@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useState, useEffect } from "react";
 import { AnimatePresence, motion } from "framer-motion";
@@ -48,16 +49,8 @@ export function Nav() {
             className="flex items-center gap-2"
             onClick={() => setIsOpen(false)}
           >
-            
-            <span
-              id="webee-logo-title"
-              className={cn(
-                "font-heading font-bold text-2xl tracking-tight",
-                scrolled ? "text-deep-charcoal" : "text-white",
-              )}
-            >
-              <span id="webee-logo-w" className="text-4xl">W</span>eBee
-            </span>
+            <Image src="/logo.png" alt="" width={48} height={48} className="h-11 w-11 rounded-xl lg:h-12 lg:w-12" priority />
+            <span className={cn("font-heading font-bold text-2xl tracking-tight", scrolled ? "text-deep-charcoal" : "text-white")}>WeBee</span>
           </Link>
 
           {/* Desktop menu */}

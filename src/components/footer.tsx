@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { Mail, Smartphone, Globe, Clock } from "lucide-react";
 
@@ -34,7 +35,7 @@ export function Footer() {
               href="/"
               className="mb-6 inline-flex items-center font-heading font-bold text-2xl tracking-tight text-white"
             >
-              <span className="text-4xl text-honey-yellow">W</span>eBee
+              <Image src="/logo.png" alt="" width={48} height={48} className="mr-2 h-12 w-12 rounded-xl" />WeBee
             </Link>
             <p className="text-warm-white/60 text-sm leading-relaxed max-w-xs">
               Your Ideas. Our Digital Hive. Premium digital development for
