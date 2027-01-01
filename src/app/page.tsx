@@ -6,6 +6,7 @@ import { FeaturedDemos } from "@/components/sections/featured-demos";
 import { WhyWebee } from "@/components/sections/why-webee";
 import { Process } from "@/components/sections/process";
 import { DeveloperSection } from "@/components/developer-section";
+import { Packages } from "@/components/sections/packages";
 import { ContactBand } from "@/components/sections/contact-band";
 import { BeeIntro } from "@/components/bee";
 
@@ -17,6 +18,7 @@ export default function Home() {
       <main className="flex-1">
         <Hero />
         <ServicesOverview />
+        <Packages />
         <FeaturedDemos />
         <WhyWebee />
         <Process />

@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 import { Smartphone, Mail } from "lucide-react";
 
 const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "918825601897";
-const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@webee.example";
+const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "msshailaendran@gmail.com";
 
 const WHATSAPP_MESSAGE = encodeURIComponent(
   "Hi WEBEE, I'm interested in your digital development services. Can we discuss my project?",
@@ -38,7 +38,6 @@ export default function Contact() {
 
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
               <div
-                className="p-8 bg-white rounded-xl border border-warm-white-muted"
                 className="p-8 bg-white/5 rounded-2xl border border-white/10"
               >
                 <div className="flex items-center gap-4 mb-6">
@@ -65,7 +64,6 @@ export default function Contact() {
               </div>
 
               <div
-                className="p-8 bg-white rounded-xl border border-warm-white-muted"
                 className="p-8 bg-white/5 rounded-2xl border border-white/10"
               >
                 <div className="flex items-center gap-4 mb-6">

@@ -58,7 +58,6 @@ export default function About() {
                 <div
                   key={approach.title}
                   className="p-8 bg-white rounded-xl border border-warm-white-muted"
-                  className="p-8 bg-white rounded-xl border border-warm-white-muted"
                 >
                   <div className="w-12 h-12 rounded-lg bg-honey-yellow/10 flex items-center justify-center text-honey-yellow mb-5">
                     <approach.icon size={24} />
@@ -93,7 +92,7 @@ export default function About() {
                   </button>
                 </a>
                 <a
-                  href={`mailto:${process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@webee.example"}?subject=Inquiry from WEBEE About page`}
+                  href={`mailto:${process.env.NEXT_PUBLIC_CONTACT_EMAIL || "msshailaendran@gmail.com"}?subject=Inquiry from WEBEE About page`}
                   className="inline-flex items-center gap-2"
                 >
                   <button className="flex items-center gap-2 border border-deep-charcoal text-deep-charcoal hover:bg-deep-charcoal hover:text-white hover:-translate-y-0.5 active:scale-95 rounded-full px-8 py-4 font-bold transition-all duration-300">

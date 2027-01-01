@@ -1,5 +1,6 @@
 import { Nav } from "@/components/nav";
 import { Footer } from "@/components/footer";
+import { Packages } from "@/components/sections/packages";
 import { ServicesClient } from "@/components/client/services-client";
 
 export const metadata = {
@@ -13,6 +14,7 @@ export default function ServicesPage() {
       <Nav />
       <main className="flex-1">
         <ServicesClient />
+        <Packages />
 
 
 

@@ -49,7 +49,6 @@ export default function HowWeWork() {
                   <div
                     key={step.step}
                     className="relative text-center"
-                    className="relative text-center"
                   >
                     <div className="w-12 h-12 rounded-full bg-honey-yellow text-deep-charcoal flex items-center justify-center mx-auto mb-6 font-heading font-bold text-lg z-10 relative">
                       {step.step}
@@ -68,7 +67,7 @@ export default function HowWeWork() {
 
             <div className="mt-16 flex justify-center">
               <Link href="/contact">
-                <div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
+                <div>
                   <span className="inline-flex items-center gap-2 text-honey-yellow font-body text-sm font-semibold underline decoration-honey-yellow/30 decoration-2 underline-offset-4">
                     Start Your Project <span aria-hidden="true">→</span>
                   </span>

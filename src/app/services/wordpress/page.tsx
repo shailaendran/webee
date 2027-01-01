@@ -10,7 +10,7 @@ import { motion } from "framer-motion";
 import { Check, Smartphone, Mail } from "lucide-react";
 
 const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "918825601897";
-const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@webee.example";
+const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "msshailaendran@gmail.com";
 const WHATSAPP_MESSAGE = encodeURIComponent(
   "Hi WEBEE, I'm interested in WordPress development services. Can we discuss a project?",
 );

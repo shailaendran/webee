@@ -9,7 +9,7 @@ const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "918825601897
 const WHATSAPP_MESSAGE = encodeURIComponent(
   "Hi WEBEE, I'm interested in your services after visiting your website. I'd like to discuss a digital project.",
 );
-const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@webee.example";
+const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "msshailaendran@gmail.com";
 
 export function Hero() {
   return (

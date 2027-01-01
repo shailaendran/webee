@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 import { Smartphone, Mail } from "lucide-react";
 
 const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "918825601897";
-const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@webee.example";
+const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "msshailaendran@gmail.com";
 const WHATSAPP_MESSAGE = encodeURIComponent(
   "Hi WEBEE, I'm interested in starting a digital project. Can we discuss your services?",
 );
@@ -34,7 +34,7 @@ export function ContactBand() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <a
-                href={`https://wa.me/+91?text=${WHATSAPP_MESSAGE}`}
+                href={`https://wa.me/${WHATSAPP_NUMBER}?text=${WHATSAPP_MESSAGE}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2"
