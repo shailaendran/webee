@@ -128,7 +128,7 @@ export default function EcommerceDemo() {
 
       <section id="about" className="relative h-[60vh] min-h-[400px] flex items-center justify-center overflow-hidden bg-honey-yellow/5 scroll-mt-24">
         <div className="absolute inset-0 w-full h-full">
-          <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1556742049-0cfed4f7a07d?w=1600&h=900&fit=crop')] bg-cover bg-center" />
+          <div className="absolute inset-0 bg-[url('/demos/shop.svg')] bg-cover bg-center" />
           <div className="absolute inset-0 bg-gradient-to-r from-[#faf0e6]/95 via-[#f5e0dc]/60 to-[#e8d2d0]" />
         </div>
         <div className="relative z-10 px-6 lg:px-12 max-w-2xl mx-auto text-center">

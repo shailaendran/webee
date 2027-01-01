@@ -17,7 +17,7 @@ const properties = [
   { title: "Modern Downtown Loft", price: "$850,000", location: "Downtown", beds: 2, baths: 2, sqft: 1200, image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" },
   { title: "Family Suburban Home", price: "$650,000", location: "Greenwood", beds: 4, baths: 3, sqft: 2400, image: "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=400&h=300&fit=crop" },
   { title: "Luxury Penthouse", price: "$1,200,000", location: "Waterfront", beds: 3, baths: 3, sqft: 1800, image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=400&h=300&fit=crop" },
-  { title: "Cozy Cottage", price: "$420,000", location: "Hillside", beds: 2, baths: 1, sqft: 900, image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=400&h=300&fit=crop" },
+  { title: "Cozy Cottage", price: "$420,000", location: "Hillside", beds: 2, baths: 1, sqft: 900, image: "/demos/cottage.svg" },
 ];
 
 export default function RealEstateDemo() {
