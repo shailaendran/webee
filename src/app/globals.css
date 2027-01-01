@@ -1,26 +1,256 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@theme {
+  --color-honey-yellow: #F5C84C;
+  --color-honey-yellow-hover: #E9B53C;
+  --color-deep-charcoal: #10151D;
+  --color-deep-charcoal-light: #1A212C;
+  --color-warm-white: #F7F7F2;
+  --color-warm-white-soft: #EFEFE7;
+  --color-warm-white-muted: #E8E8DF;
+  
+  --font-heading: var(--font-playfair-display);
+  --font-body: var(--font-inter);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #10151D;
+  font-family: var(--font-body);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.button-shine,
+.button-outline {
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.button-shine::after {
+  position: absolute;
+  top: -60%;
+  left: -45%;
+  width: 24%;
+  height: 220%;
+  background: rgb(255 255 255 / 55%);
+  content: "";
+  pointer-events: none;
+  transform: translateX(-140%) rotate(24deg);
+  transition: transform 650ms ease;
+  z-index: 0;
+}
+
+.button-shine:hover::after {
+  transform: translateX(680%) rotate(24deg);
+}
+
+.button-outline {
+  border: 1px solid rgb(245 200 76 / 65%);
+  color: #F7F7F2;
+  position: relative;
+}
+
+.button-outline::before {
+  position: absolute;
+  inset: 0;
+  background: #F5C84C;
+  content: "";
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 300ms ease;
+  z-index: 0;
+}
+
+.button-outline:hover {
+  color: #10151D;
+}
+
+.button-outline:hover::before {
+  transform: scaleX(1);
+}
+
+[data-uiverse-tooltip] {
+  position: relative;
+}
+
+[data-uiverse-tooltip]::after {
+  position: absolute;
+  top: calc(100% + 0.55rem);
+  left: 50%;
+  z-index: 80;
+  max-width: min(16rem, calc(100vw - 2rem));
+  padding: 0.4rem 0.65rem;
+  border: 1px solid rgb(245 200 76 / 55%);
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #10151D, #293640);
+  box-shadow: 0 8px 20px rgb(16 21 29 / 24%);
+  color: #F7F7F2;
+  content: attr(data-uiverse-tooltip);
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, 0.25rem) scale(0.96);
+  transform-origin: top center;
+  transition: opacity 160ms ease, transform 160ms ease, visibility 160ms ease;
+  visibility: hidden;
+}
+
+[data-uiverse-tooltip]:hover::after,
+[data-uiverse-tooltip]:focus-visible::after,
+[data-uiverse-tooltip]:focus-within::after {
+  opacity: 1;
+  transform: translate(-50%, 0) scale(1);
+  visibility: visible;
+}
+
+[data-uiverse-tooltip]:focus-visible {
+  outline: 2px solid #F5C84C;
+  outline-offset: 3px;
+}
+
+[data-demo-button="shine"],
+[data-demo-button="primary"] {
+  background-image: linear-gradient(
+    110deg,
+    transparent 0%,
+    transparent 42%,
+    rgb(255 255 255 / 60%) 50%,
+    transparent 58%,
+    transparent 100%
+  );
+  background-position: 100% 0;
+  background-size: 240% 100%;
+  transition: background-position 650ms ease, box-shadow 250ms ease, transform 250ms ease;
+}
+
+[data-demo-button="shine"]:hover,
+[data-demo-button="shine"]:focus-visible,
+[data-demo-button="primary"]:hover,
+[data-demo-button="primary"]:focus-visible {
+  background-position: 0 0;
+  box-shadow: 0 10px 24px -8px rgb(245 200 76 / 65%);
+}
+
+[data-demo-button="outline"],
+[data-demo-button="secondary"] {
+  border: 1px solid rgb(245 200 76 / 65%);
+  background-image: linear-gradient(110deg, #F5C84C 50%, transparent 50%);
+  background-position: 100% 0;
+  background-size: 220% 100%;
+  transition: background-position 350ms ease, color 250ms ease, transform 250ms ease;
+}
+
+[data-demo-button="outline"]:hover,
+[data-demo-button="outline"]:focus-visible,
+[data-demo-button="secondary"]:hover,
+[data-demo-button="secondary"]:focus-visible {
+  background-position: 0 0;
+  color: #10151D;
+}
+
+[data-demo-button="press"],
+[data-demo-button="success"] {
+  box-shadow: 0 4px 0 #C49317;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+[data-demo-button="press"]:hover,
+[data-demo-button="success"]:hover {
+  box-shadow: 0 2px 0 #C49317;
+  transform: translateY(2px);
+}
+
+[data-demo-button="press"]:active,
+[data-demo-button="success"]:active {
+  box-shadow: 0 0 0 #C49317;
+  transform: translateY(4px);
+}
+
+[data-demo-button="soft"],
+[data-demo-button="default"],
+[data-demo-button="info"] {
+  transition: background-color 200ms ease, border-color 200ms ease, box-shadow 200ms ease, transform 200ms ease;
+}
+
+[data-demo-button="soft"]:hover,
+[data-demo-button="soft"]:focus-visible,
+[data-demo-button="default"]:hover,
+[data-demo-button="default"]:focus-visible,
+[data-demo-button="info"]:hover,
+[data-demo-button="info"]:focus-visible {
+  box-shadow: 0 6px 16px -8px rgb(245 200 76 / 75%);
+  transform: translateY(-2px);
+}
+
+@keyframes flapWings {
+  0%,
+  100% {
+    transform: rotate(-15deg);
+  }
+
+  50% {
+    transform: rotate(15deg);
+  }
+}
+
+.bee-wing {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: flapWings 0.28s ease-in-out infinite alternate;
+}
+
+.bee-wing-front {
+  animation-delay: -0.14s;
+}
+
+#bee-intro #beeGroup,
+#bee-intro #bee-landing,
+#bee-intro #honeyW,
+#bee-intro #honeyW ~ use,
+#bee-intro #logoLetters {
+  display: none;
+}
+
+#bee-intro.intro-finished {
+  background-color: transparent;
+  pointer-events: none;
+}
+
+#bee-intro #beeIntroBackdrop,
+#bee-intro #introAmbientGlow,
+#bee-intro #beeTrailPath {
+  transition: opacity 900ms ease;
+}
+
+#bee-intro.intro-finished #beeIntroBackdrop,
+#bee-intro.intro-finished #introAmbientGlow,
+#bee-intro.intro-finished #beeTrailPath {
+  opacity: 0;
+}
+
+#webee-logo-w {
+  transition: color 900ms ease;
+}
+
+#webee-logo-w.intro-landed {
+  color: #F5C84C !important;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
