@@ -35,7 +35,7 @@ export function Footer() {
               href="/"
               className="mb-6 inline-flex items-center font-heading font-bold text-2xl tracking-tight text-white"
             >
-              <Image src="/logo.png" alt="" width={48} height={48} className="mr-2 h-12 w-12 rounded-xl" />WeBee
+              <Image src="/logo.png" alt="" width={48} height={48} className="mr-2 h-12 w-12" />WeBee
             </Link>
             <p className="text-warm-white/60 text-sm leading-relaxed max-w-xs">
               Your Ideas. Our Digital Hive. Premium digital development for
