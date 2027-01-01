@@ -1,7 +1,7 @@
 import { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://webee.example";
+  const baseUrl = "https://webee-phi.vercel.app";
 
   const routes = [
     "",

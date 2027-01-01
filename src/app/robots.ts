@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://webee.example/sitemap.xml",
+    sitemap: "https://webee-phi.vercel.app/sitemap.xml",
   };
 }
