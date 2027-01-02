@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { useEffect, useState } from "react";
 import { Mail, Smartphone, Globe, Clock } from "lucide-react";
 
 const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "918825601897";
@@ -25,6 +26,12 @@ const footerLinks = {
 };
 
 export function Footer() {
+  const [year, setYear] = useState(2027);
+
+  useEffect(() => {
+    setYear(new Date().getFullYear());
+  }, []);
+
   return (
     <footer className="bg-deep-charcoal text-warm-white">
       <div className="px-6 lg:px-12 py-12">
@@ -116,7 +123,7 @@ export function Footer() {
             WEBEE. Demo concepts shown are WEBEE creations, not completed client projects.
           </p>
           <div className="flex items-center gap-6 text-warm-white/40 text-xs">
-            <span>© {new Date().getFullYear()} WEBEE. All rights reserved.</span>
+            <span>© {year} WEBEE. All rights reserved.</span>
           </div>
         </div>
       </div>
