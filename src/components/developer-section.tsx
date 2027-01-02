@@ -27,7 +27,7 @@ export function DeveloperSection({ className }: DeveloperSectionProps) {
             Two developers. Different strengths. One shared vision — building better digital experiences.
           </h2>
           <p className="text-deep-charcoal/60 text-lg max-w-2xl mx-auto leading-relaxed">
-            Honey Yellow: #F5C84C / Deep Charcoal: #10151D / Warm White: #F7F7F2
+            A focused team combining design, frontend, backend, and application development.
           </p>
         </div>
 
