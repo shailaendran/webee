@@ -121,27 +121,6 @@ export function DeveloperProfile({ developer }: DeveloperProfileProps) {
       whileTap={{ scale: 0.98 }}
       className="group relative overflow-hidden rounded-2xl bg-white p-6 md:p-8 shadow-sm border border-white/5 hover:border-honey-yellow/20 transition-all duration-300"
     >
-      {/* Profile visual: intentional placeholder until real portraits are supplied */}
-      <motion.div
-        whileHover={{ scale: 1.02, transition: { type: "spring", stiffness: 400, damping: 20 } }}
-        className="relative flex w-full h-48 md:h-[420px] flex-col items-center justify-center overflow-hidden rounded-2xl mb-6 border border-honey-yellow/15 bg-gradient-to-br from-[#fffaf0] via-[#f7f4e9] to-[#eee9d9]"
-        role="img"
-        aria-label={developer.imageAlt}
-      >
-        <div className="absolute -right-12 -top-16 h-56 w-56 rounded-full bg-honey-yellow/10 blur-3xl" />
-        <div className="relative flex h-24 w-24 md:h-32 md:w-32 items-center justify-center rounded-full border border-honey-yellow/30 bg-white/80 shadow-lg shadow-honey-yellow/10">
-          <span className="font-heading text-4xl md:text-5xl font-bold text-honey-yellow">
-            {developer.id === "developer-one" ? "01" : "02"}
-          </span>
-        </div>
-        <span className="relative mt-5 text-xs font-semibold uppercase tracking-[0.22em] text-deep-charcoal/45">
-          {developer.role}
-        </span>
-        <span className="relative mt-2 text-xs text-deep-charcoal/35">
-          Profile photo coming soon
-        </span>
-      </motion.div>
-
       {/* Name and role */}
       <motion.h3
         whileHover={{ y: -2, transition: { type: "spring", stiffness: 300, damping: 25 } }}
