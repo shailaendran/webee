@@ -65,7 +65,7 @@ export function Nav() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-sm font-medium text-deep-charcoal/80 hover:text-honey-yellow transition-colors"
+                className={cn("text-sm font-medium transition-colors", scrolled ? "text-deep-charcoal/80 hover:text-honey-yellow" : "text-white/90 hover:text-honey-yellow")}
                 onClick={() => setIsOpen(false)}
               >
                 {link.label}
@@ -87,7 +87,7 @@ export function Nav() {
           {/* Mobile toggle */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="lg:hidden p-2 text-deep-charcoal"
+            className={cn("lg:hidden p-2 rounded-lg transition-colors", scrolled ? "text-deep-charcoal" : "text-white")}
             aria-label="Toggle menu"
           >
             {isOpen ? <X size={24} /> : <Menu size={24} />}
