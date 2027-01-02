@@ -139,7 +139,7 @@ export function DeveloperProfile({ developer }: DeveloperProfileProps) {
       </p>
 
       {/* Skills */}
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-2 mb-6">
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-2 mb-6">
         {developer.skills.map((skill) => (
           <SkillTag key={skill.name} name={skill.name} confirmed={skill.confirmed} />
         ))}
