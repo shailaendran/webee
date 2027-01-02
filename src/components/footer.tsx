@@ -116,7 +116,7 @@ export function Footer() {
             WEBEE. Demo concepts shown are WEBEE creations, not completed client projects.
           </p>
           <div className="flex items-center gap-6 text-warm-white/40 text-xs">
-            <span>© 2026 WEBEE. All rights reserved.</span>
+            <span>© {new Date().getFullYear()} WEBEE. All rights reserved.</span>
           </div>
         </div>
       </div>
