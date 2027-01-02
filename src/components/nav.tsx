@@ -1,10 +1,9 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useState, useEffect } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { Menu, X, Mail, Smartphone } from "lucide-react";
+import { Menu, X, Smartphone } from "lucide-react";
 import Button from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -50,10 +49,7 @@ export function Nav() {
             onClick={() => setIsOpen(false)}
           >
             <span className={cn("flex items-baseline font-heading font-bold text-2xl tracking-tight", scrolled ? "text-deep-charcoal" : "text-white")}>
-              <span className="relative inline-block">
-                <span className="text-5xl lg:text-6xl leading-none text-honey-yellow [text-shadow:0_0_6px_rgba(245,200,76,0.9),0_0_18px_rgba(245,180,30,0.75),0_0_34px_rgba(245,170,0,0.5)]">W</span>
-                <Image src="/bee.png" alt="" width={192} height={125} priority className="pointer-events-none absolute left-1/2 -top-3 w-9 h-auto -translate-x-1/2 lg:-top-4 lg:w-11" />
-              </span>
+              <span className="text-5xl lg:text-6xl leading-none text-honey-yellow [text-shadow:0_0_6px_rgba(245,200,76,0.9),0_0_18px_rgba(245,180,30,0.75),0_0_34px_rgba(245,170,0,0.5)]">W</span>
               eBee
             </span>
           </Link>
