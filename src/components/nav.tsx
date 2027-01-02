@@ -49,7 +49,12 @@ export function Nav() {
             onClick={() => setIsOpen(false)}
           >
             <span className={cn("flex items-baseline font-heading font-bold text-2xl tracking-tight", scrolled ? "text-deep-charcoal" : "text-white")}>
-              <span className="text-5xl lg:text-6xl leading-none text-honey-yellow [text-shadow:0_0_6px_rgba(245,200,76,0.9),0_0_18px_rgba(245,180,30,0.75),0_0_34px_rgba(245,170,0,0.5)]">W</span>
+              <span
+                id="webee-logo-w"
+                className="text-5xl lg:text-6xl leading-none [text-shadow:0_0_6px_rgba(245,200,76,0.9),0_0_18px_rgba(245,180,30,0.75),0_0_34px_rgba(245,170,0,0.5)]"
+              >
+                W
+              </span>
               eBee
             </span>
           </Link>
