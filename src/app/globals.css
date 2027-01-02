@@ -235,29 +235,31 @@ body {
   opacity: 0;
 }
 
-/* The W stays clean white until the bee lands, then gains a honey glow. */
+/* Keep the header W pure white with absolutely no glow until the bee lands. */
 #webee-logo-w {
-  color: #fff;
-  background-image:
-    linear-gradient(#fff, #fff),
-    linear-gradient(90deg, #FFE99A 0%, #F5C84C 48%, #D99A17 100%);
-  background-repeat: no-repeat;
-  background-size: 100% 100%, 0% 100%;
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  text-shadow: none;
+  color: #fff !important;
+  background: none !important;
+  -webkit-text-fill-color: #fff !important;
+  text-shadow: none !important;
+  filter: none !important;
   transition:
-    background-size 1.35s cubic-bezier(0.22, 1, 0.36, 1),
-    text-shadow 500ms ease;
+    color 450ms ease,
+    text-shadow 500ms ease,
+    filter 500ms ease;
 }
 
+/* Only the bee landing event adds the honey fill and glow. */
 #webee-logo-w.intro-landed {
-  background-size: 100% 100%, 100% 100%;
+  color: transparent !important;
+  background: linear-gradient(90deg, #FFE99A 0%, #F5C84C 48%, #D99A17 100%) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
   text-shadow:
     0 0 6px rgba(245, 200, 76, 0.9),
     0 0 18px rgba(245, 180, 30, 0.75),
-    0 0 34px rgba(245, 170, 0, 0.5);
+    0 0 34px rgba(245, 170, 0, 0.5) !important;
+  filter: drop-shadow(0 0 5px rgba(245, 200, 76, 0.35));
 }
 
 /* Reduced motion support */
