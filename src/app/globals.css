@@ -235,7 +235,7 @@ body {
   opacity: 0;
 }
 
-/* The flying bee triggers a left-to-right honey fill on the header W. */
+/* The W stays clean white until the bee lands, then gains a honey glow. */
 #webee-logo-w {
   color: #fff;
   background-image:
@@ -246,11 +246,18 @@ body {
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  transition: background-size 1.35s cubic-bezier(0.22, 1, 0.36, 1);
+  text-shadow: none;
+  transition:
+    background-size 1.35s cubic-bezier(0.22, 1, 0.36, 1),
+    text-shadow 500ms ease;
 }
 
 #webee-logo-w.intro-landed {
   background-size: 100% 100%, 100% 100%;
+  text-shadow:
+    0 0 6px rgba(245, 200, 76, 0.9),
+    0 0 18px rgba(245, 180, 30, 0.75),
+    0 0 34px rgba(245, 170, 0, 0.5);
 }
 
 /* Reduced motion support */
