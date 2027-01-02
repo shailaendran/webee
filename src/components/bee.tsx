@@ -317,7 +317,7 @@ export function BeeIntro() {
             from="1"
             to="0"
             begin="0s"
-            dur="3.2s"
+            dur="1.2s"
             fill="freeze"
           />
         </path>
@@ -327,7 +327,7 @@ export function BeeIntro() {
             id="introBeeMotion"
             path={flightPath}
             begin="0s"
-            dur="3.2s"
+            dur="1.2s"
             calcMode="paced"
             fill="freeze"
           />
